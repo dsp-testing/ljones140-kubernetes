@@ -5,6 +5,7 @@
 // Run hack/update-vendor.sh to update go.mod files and the vendor directory.
 
 
+
 module k8s.io/kubernetes
 
 go 1.25.0
